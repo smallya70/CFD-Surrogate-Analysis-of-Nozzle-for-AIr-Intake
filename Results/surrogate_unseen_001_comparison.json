@@ -1,0 +1,41 @@
+{
+  "case_id": "case_unseen_001",
+  "model": "/home/smallya1970/Nozzle_CFD/AI_Model/nozzle_surrogate_38_good.joblib",
+  "cfd": "/home/smallya1970/Nozzle_CFD/Results/surrogate_unseen_001_cfd.csv",
+  "comparison_csv": "/home/smallya1970/Nozzle_CFD/Results/surrogate_unseen_001_comparison.csv",
+  "inputs": {
+    "mass_flow_kg_s": 0.0072,
+    "inlet_temperature_K": 330.0,
+    "outlet_pressure_Pa": 101000.0
+  },
+  "outputs": {
+    "outlet_U_mag_m_s": {
+      "cfd": 6.539437489860732,
+      "surrogate": 6.539294294281193,
+      "error": -0.0001431955795387907,
+      "abs_error": 0.0001431955795387907,
+      "pct_error": 0.002189723195011996
+    },
+    "outlet_T_K": {
+      "cfd": 330.04078,
+      "surrogate": 330.0531614693659,
+      "error": 0.012381469365891462,
+      "abs_error": 0.012381469365891462,
+      "pct_error": 0.0037514968198449484
+    },
+    "outlet_p_Pa": {
+      "cfd": 101000.0,
+      "surrogate": 101001.50914854114,
+      "error": 1.5091485411394387,
+      "abs_error": 1.5091485411394387,
+      "pct_error": 0.0014942064763756818
+    },
+    "outlet_rho_kg_m3": {
+      "cfd": 1.1476306,
+      "surrogate": 1.147553303869301,
+      "error": -7.729613069895613e-05,
+      "abs_error": 7.729613069895613e-05,
+      "pct_error": 0.006735279688338401
+    }
+  }
+}

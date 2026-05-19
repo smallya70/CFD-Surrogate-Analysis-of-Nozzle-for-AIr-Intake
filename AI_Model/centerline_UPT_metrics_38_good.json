@@ -1,0 +1,78 @@
+{
+  "rows": 4598,
+  "cases": 38,
+  "cv_splits": 5,
+  "validation": "GroupKFold by case_id",
+  "selected_model": "mlp",
+  "inputs": [
+    "mass_flow_kg_s",
+    "inlet_temperature_K",
+    "outlet_pressure_Pa",
+    "x_m"
+  ],
+  "outputs": [
+    "U_mag_m_s",
+    "p_Pa",
+    "T_K"
+  ],
+  "model_comparison": [
+    {
+      "name": "mlp",
+      "selection_score_normalized_mae": 0.01223794316440213,
+      "mae": {
+        "U_mag_m_s": 0.4067939238994958,
+        "p_Pa": 226.7488981719217,
+        "T_K": 0.8574564377928579
+      },
+      "normalized_mae": {
+        "U_mag_m_s": 0.013773487971416599,
+        "p_Pa": 0.01163369282458156,
+        "T_K": 0.01130664869720823
+      },
+      "r2": {
+        "U_mag_m_s": 0.9919761565092015,
+        "p_Pa": 0.9969865022888997,
+        "T_K": 0.9974658123943869
+      }
+    },
+    {
+      "name": "extra_trees",
+      "selection_score_normalized_mae": 0.11451630062644681,
+      "mae": {
+        "U_mag_m_s": 2.5412192165457013,
+        "p_Pa": 143.52281540974758,
+        "T_K": 18.96996675557568
+      },
+      "normalized_mae": {
+        "U_mag_m_s": 0.0860422200417933,
+        "p_Pa": 0.007363653632972242,
+        "T_K": 0.2501430282045749
+      },
+      "r2": {
+        "U_mag_m_s": 0.7123775810460653,
+        "p_Pa": 0.9985546566149057,
+        "T_K": -0.00844550016939083
+      }
+    },
+    {
+      "name": "random_forest",
+      "selection_score_normalized_mae": 0.12148617437807276,
+      "mae": {
+        "U_mag_m_s": 2.797111226641946,
+        "p_Pa": 682.1177932928857,
+        "T_K": 17.80299819358249
+      },
+      "normalized_mae": {
+        "U_mag_m_s": 0.09470637482870949,
+        "p_Pa": 0.03499707800711823,
+        "T_K": 0.23475507029839057
+      },
+      "r2": {
+        "U_mag_m_s": 0.6302196675907451,
+        "p_Pa": 0.9790516464431384,
+        "T_K": 0.023986979722342205
+      }
+    }
+  ],
+  "note": "Centerline-only U/p/T distribution surrogate at final CFD frame. Not a full 2D/3D field model."
+}

@@ -1,0 +1,32 @@
+{
+  "case_id": "case_unseen_001",
+  "model": "/home/smallya1970/Nozzle_CFD/AI_Model/centerline_pT_surrogate_38_good.joblib",
+  "line": "/home/smallya1970/Nozzle_CFD/Results/cases_unseen/case_unseen_001/postProcessing/centerline/300/line.xy",
+  "comparison_csv": "/home/smallya1970/Nozzle_CFD/Results/centerline_unseen_001_pT_comparison.csv",
+  "sample_points": 121,
+  "inputs": {
+    "mass_flow_kg_s": 0.0072,
+    "inlet_temperature_K": 330.0,
+    "outlet_pressure_Pa": 101000.0
+  },
+  "outputs": {
+    "p_Pa": {
+      "mae": 163.6448308476788,
+      "max_abs_error": 278.6604701792385,
+      "mean_pct_error": 0.16208748907895554,
+      "max_pct_error": 0.2762069788277077,
+      "worst_x_m": 0.016666667,
+      "worst_cfd": 100888.28,
+      "worst_surrogate": 101166.94047017924
+    },
+    "T_K": {
+      "mae": 0.5111003910782335,
+      "max_abs_error": 1.147018767996883,
+      "mean_pct_error": 0.1548590539431153,
+      "max_pct_error": 0.34758144484754033,
+      "worst_x_m": -0.07,
+      "worst_cfd": 330.0,
+      "worst_surrogate": 328.8529812320031
+    }
+  }
+}

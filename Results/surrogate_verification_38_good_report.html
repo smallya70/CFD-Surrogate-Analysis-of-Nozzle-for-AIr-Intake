@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Nozzle Surrogate Verification Report</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #20242a;
+      background: #f5f7fa;
+    }
+    main {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 28px 22px 44px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      font-weight: 700;
+    }
+    h2 {
+      margin: 30px 0 12px;
+      font-size: 20px;
+    }
+    p {
+      margin: 0 0 18px;
+      color: #52606d;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: #fff;
+      border: 1px solid #d9e0e8;
+    }
+    th, td {
+      padding: 10px 12px;
+      border-bottom: 1px solid #e4e9ef;
+      text-align: left;
+      font-size: 14px;
+    }
+    th {
+      background: #ecf1f6;
+      font-weight: 700;
+    }
+    .plots {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 16px;
+    }
+    figure {
+      margin: 0;
+      background: #fff;
+      border: 1px solid #d9e0e8;
+      padding: 12px;
+    }
+    figcaption {
+      margin-bottom: 8px;
+      font-weight: 700;
+      color: #374151;
+    }
+    svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    text {
+      fill: #52606d;
+      font-size: 11px;
+    }
+    .axis {
+      stroke: #8996a3;
+      stroke-width: 1;
+    }
+    .ideal {
+      stroke: #1f6feb;
+      stroke-width: 1.4;
+      stroke-dasharray: 4 4;
+    }
+    .points circle {
+      fill: #1f6feb;
+      opacity: 0.78;
+    }
+    .pos {
+      fill: #0f766e;
+      opacity: 0.8;
+    }
+    .neg {
+      fill: #b42318;
+      opacity: 0.8;
+    }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Nozzle Surrogate Verification Report</h1>
+  <p>Saved-model verification against 38 selected CFD rows from /home/smallya1970/Nozzle_CFD/Results/surrogate_verification_38_good.csv.</p>
+  <table>
+    <thead>
+      <tr>
+        <th>Output</th>
+        <th>Mean abs error</th>
+        <th>Max abs error</th>
+        <th>Mean percent error</th>
+        <th>Max percent error</th>
+        <th>Worst case</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>Outlet velocity magnitude</td><td>0.000844474 m/s</td><td>0.00255441 m/s</td><td>0.0124256%</td><td>0.0537917%</td><td>case_0040</td></tr><tr><td>Outlet temperature</td><td>0.00626054 K</td><td>0.0161843 K</td><td>0.00194629%</td><td>0.00540174%</td><td>case_0006</td></tr><tr><td>Outlet pressure</td><td>1.48526 Pa</td><td>4.37535 Pa</td><td>0.0015073%</td><td>0.00416484%</td><td>case_0047</td></tr><tr><td>Outlet density</td><td>7.11261e-05 kg/m3</td><td>0.0001478 kg/m3</td><td>0.00617367%</td><td>0.0124961%</td><td>case_0047</td></tr>
+    </tbody>
+  </table>
+  
+<section>
+  <h2>Outlet velocity magnitude</h2>
+  <div class="plots">
+    <figure>
+      <figcaption>Parity</figcaption>
+      
+<svg viewBox="0 0 460 320" role="img" aria-label="Parity plot for outlet_U_mag_m_s">
+  <rect x="0" y="0" width="460" height="320" rx="6" fill="#ffffff" />
+  <line x1="54" y1="272" x2="442" y2="18" class="ideal" />
+  <line x1="54" y1="272" x2="442" y2="272" class="axis" />
+  <line x1="54" y1="272" x2="54" y2="18" class="axis" />
+  <text x="248.0" y="308" text-anchor="middle">CFD actual</text>
+  <text x="15" y="145.0" transform="rotate(-90 15 145.0)" text-anchor="middle">Surrogate predicted</text>
+  <text x="54" y="290" text-anchor="start">3.83</text>
+  <text x="442" y="290" text-anchor="end">11.32</text>
+  <text x="46" y="272" text-anchor="end">3.83</text>
+  <text x="46" y="22" text-anchor="end">11.32</text>
+  <g class="points">
+    <circle cx="216.40" cy="165.68" r="3.6"><title>case_0001</title></circle><circle cx="102.47" cy="240.28" r="3.6"><title>case_0002</title></circle><circle cx="268.81" cy="131.38" r="3.6"><title>case_0004</title></circle><circle cx="203.34" cy="174.24" r="3.6"><title>case_0006</title></circle><circle cx="390.07" cy="51.96" r="3.6"><title>case_0007</title></circle><circle cx="123.86" cy="226.31" r="3.6"><title>case_0008</title></circle><circle cx="80.94" cy="254.34" r="3.6"><title>case_0009</title></circle><circle cx="180.70" cy="189.10" r="3.6"><title>case_0010</title></circle><circle cx="118.63" cy="229.71" r="3.6"><title>case_0011</title></circle><circle cx="172.13" cy="194.68" r="3.6"><title>case_0012</title></circle><circle cx="388.62" cy="53.00" r="3.6"><title>case_0014</title></circle><circle cx="71.69" cy="260.45" r="3.6"><title>case_0017</title></circle><circle cx="182.10" cy="188.13" r="3.6"><title>case_0018</title></circle><circle cx="84.10" cy="252.21" r="3.6"><title>case_0019</title></circle><circle cx="113.93" cy="232.81" r="3.6"><title>case_0020</title></circle><circle cx="295.28" cy="114.03" r="3.6"><title>case_0021</title></circle><circle cx="370.09" cy="65.08" r="3.6"><title>case_0022</title></circle><circle cx="244.73" cy="147.12" r="3.6"><title>case_0023</title></circle><circle cx="411.27" cy="38.11" r="3.6"><title>case_0025</title></circle><circle cx="320.83" cy="97.30" r="3.6"><title>case_0026</title></circle><circle cx="280.88" cy="123.45" r="3.6"><title>case_0027</title></circle><circle cx="87.96" cy="249.69" r="3.6"><title>case_0028</title></circle><circle cx="313.50" cy="102.04" r="3.6"><title>case_0030</title></circle><circle cx="340.44" cy="84.52" r="3.6"><title>case_0031</title></circle><circle cx="323.44" cy="95.62" r="3.6"><title>case_0032</title></circle><circle cx="222.03" cy="162.01" r="3.6"><title>case_0033</title></circle><circle cx="361.88" cy="70.42" r="3.6"><title>case_0034</title></circle><circle cx="148.42" cy="210.19" r="3.6"><title>case_0035</title></circle><circle cx="355.83" cy="74.42" r="3.6"><title>case_0036</title></circle><circle cx="154.81" cy="206.02" r="3.6"><title>case_0037</title></circle><circle cx="311.65" cy="103.30" r="3.6"><title>case_0038</title></circle><circle cx="290.85" cy="116.96" r="3.6"><title>case_0039</title></circle><circle cx="424.36" cy="29.63" r="3.6"><title>case_0040</title></circle><circle cx="367.52" cy="66.69" r="3.6"><title>case_0042</title></circle><circle cx="237.16" cy="152.13" r="3.6"><title>case_0043</title></circle><circle cx="145.99" cy="211.78" r="3.6"><title>case_0045</title></circle><circle cx="187.16" cy="184.84" r="3.6"><title>case_0047</title></circle><circle cx="255.91" cy="139.85" r="3.6"><title>case_0048</title></circle>
+  </g>
+</svg>
+
+    </figure>
+    <figure>
+      <figcaption>Error by case</figcaption>
+      
+<svg viewBox="0 0 460 220" role="img" aria-label="Error plot for outlet_U_mag_m_s">
+  <rect x="0" y="0" width="460" height="220" rx="6" fill="#ffffff" />
+  <line x1="54" y1="100.00" x2="442" y2="100.00" class="ideal" />
+  <line x1="54" y1="182" x2="442" y2="182" class="axis" />
+  <line x1="54" y1="182" x2="54" y2="18" class="axis" />
+  <text x="248.0" y="210" text-anchor="middle">Case index</text>
+  <text x="15" y="100.0" transform="rotate(-90 15 100.0)" text-anchor="middle">Prediction error</text>
+  <text x="46" y="22" text-anchor="end">+0.00255</text>
+  <text x="46" y="182" text-anchor="end">-0.00255</text>
+  <g>
+    <rect class="pos" x="55.00" y="95.13" width="8.21" height="4.87"><title>case_0001: 0.000151656</title></rect><rect class="neg" x="65.21" y="100.00" width="8.21" height="13.76"><title>case_0002: -0.000428642</title></rect><rect class="neg" x="75.42" y="100.00" width="8.21" height="5.01"><title>case_0004: -0.000156196</title></rect><rect class="neg" x="85.63" y="100.00" width="8.21" height="5.74"><title>case_0006: -0.000178825</title></rect><rect class="pos" x="95.84" y="62.75" width="8.21" height="37.25"><title>case_0007: 0.00116028</title></rect><rect class="neg" x="106.05" y="100.00" width="8.21" height="41.37"><title>case_0008: -0.00128862</title></rect><rect class="pos" x="116.26" y="81.77" width="8.21" height="18.23"><title>case_0009: 0.000567815</title></rect><rect class="neg" x="126.47" y="100.00" width="8.21" height="42.84"><title>case_0010: -0.00133455</title></rect><rect class="neg" x="136.68" y="100.00" width="8.21" height="18.16"><title>case_0011: -0.000565651</title></rect><rect class="neg" x="146.89" y="100.00" width="8.21" height="13.60"><title>case_0012: -0.0004237</title></rect><rect class="neg" x="157.11" y="100.00" width="8.21" height="57.36"><title>case_0014: -0.00178683</title></rect><rect class="neg" x="167.32" y="100.00" width="8.21" height="31.12"><title>case_0017: -0.000969555</title></rect><rect class="pos" x="177.53" y="96.04" width="8.21" height="3.96"><title>case_0018: 0.000123236</title></rect><rect class="pos" x="187.74" y="23.83" width="8.21" height="76.17"><title>case_0019: 0.00237273</title></rect><rect class="neg" x="197.95" y="100.00" width="8.21" height="46.99"><title>case_0020: -0.00146377</title></rect><rect class="pos" x="208.16" y="86.31" width="8.21" height="13.69"><title>case_0021: 0.000426567</title></rect><rect class="pos" x="218.37" y="97.35" width="8.21" height="2.65"><title>case_0022: 8.24342e-05</title></rect><rect class="pos" x="228.58" y="79.03" width="8.21" height="20.97"><title>case_0023: 0.000653193</title></rect><rect class="pos" x="238.79" y="90.40" width="8.21" height="9.60"><title>case_0025: 0.000299158</title></rect><rect class="pos" x="249.00" y="75.37" width="8.21" height="24.63"><title>case_0026: 0.000767377</title></rect><rect class="pos" x="259.21" y="75.43" width="8.21" height="24.57"><title>case_0027: 0.000765303</title></rect><rect class="pos" x="269.42" y="26.52" width="8.21" height="73.48"><title>case_0028: 0.00228898</title></rect><rect class="pos" x="279.63" y="25.21" width="8.21" height="74.79"><title>case_0030: 0.00232966</title></rect><rect class="neg" x="289.84" y="100.00" width="8.21" height="37.79"><title>case_0031: -0.0011772</title></rect><rect class="neg" x="300.05" y="100.00" width="8.21" height="9.28"><title>case_0032: -0.000288966</title></rect><rect class="neg" x="310.26" y="100.00" width="8.21" height="12.30"><title>case_0033: -0.000383183</title></rect><rect class="pos" x="320.47" y="74.68" width="8.21" height="25.32"><title>case_0034: 0.000788829</title></rect><rect class="pos" x="330.68" y="98.83" width="8.21" height="1.17"><title>case_0035: 3.65471e-05</title></rect><rect class="neg" x="340.89" y="100.00" width="8.21" height="9.98"><title>case_0036: -0.000310779</title></rect><rect class="neg" x="351.11" y="100.00" width="8.21" height="14.27"><title>case_0037: -0.000444442</title></rect><rect class="pos" x="361.32" y="67.27" width="8.21" height="32.73"><title>case_0038: 0.00101955</title></rect><rect class="neg" x="371.53" y="100.00" width="8.21" height="10.26"><title>case_0039: -0.000319712</title></rect><rect class="neg" x="381.74" y="100.00" width="8.21" height="82.00"><title>case_0040: -0.00255441</title></rect><rect class="pos" x="391.95" y="32.48" width="8.21" height="67.52"><title>case_0042: 0.00210321</title></rect><rect class="neg" x="402.16" y="100.00" width="8.21" height="30.16"><title>case_0043: -0.000939385</title></rect><rect class="pos" x="412.37" y="96.51" width="8.21" height="3.49"><title>case_0045: 0.000108581</title></rect><rect class="neg" x="422.58" y="100.00" width="8.21" height="9.27"><title>case_0047: -0.000288841</title></rect><rect class="neg" x="432.79" y="100.00" width="8.21" height="23.81"><title>case_0048: -0.000741666</title></rect>
+  </g>
+</svg>
+
+    </figure>
+  </div>
+</section>
+
+<section>
+  <h2>Outlet temperature</h2>
+  <div class="plots">
+    <figure>
+      <figcaption>Parity</figcaption>
+      
+<svg viewBox="0 0 460 320" role="img" aria-label="Parity plot for outlet_T_K">
+  <rect x="0" y="0" width="460" height="320" rx="6" fill="#ffffff" />
+  <line x1="54" y1="272" x2="442" y2="18" class="ideal" />
+  <line x1="54" y1="272" x2="442" y2="272" class="axis" />
+  <line x1="54" y1="272" x2="54" y2="18" class="axis" />
+  <text x="248.0" y="308" text-anchor="middle">CFD actual</text>
+  <text x="15" y="145.0" transform="rotate(-90 15 145.0)" text-anchor="middle">Surrogate predicted</text>
+  <text x="54" y="290" text-anchor="start">279.7</text>
+  <text x="442" y="290" text-anchor="end">362.6</text>
+  <text x="46" y="272" text-anchor="end">279.7</text>
+  <text x="46" y="22" text-anchor="end">362.6</text>
+  <g class="points">
+    <circle cx="270.79" cy="130.06" r="3.6"><title>case_0001</title></circle><circle cx="191.59" cy="181.95" r="3.6"><title>case_0002</title></circle><circle cx="262.74" cy="135.35" r="3.6"><title>case_0004</title></circle><circle cx="147.11" cy="211.10" r="3.6"><title>case_0006</title></circle><circle cx="412.46" cy="37.35" r="3.6"><title>case_0007</title></circle><circle cx="71.64" cy="260.43" r="3.6"><title>case_0008</title></circle><circle cx="249.08" cy="144.29" r="3.6"><title>case_0009</title></circle><circle cx="389.30" cy="52.54" r="3.6"><title>case_0010</title></circle><circle cx="320.52" cy="97.50" r="3.6"><title>case_0011</title></circle><circle cx="206.36" cy="172.28" r="3.6"><title>case_0012</title></circle><circle cx="153.83" cy="206.63" r="3.6"><title>case_0014</title></circle><circle cx="354.88" cy="75.05" r="3.6"><title>case_0017</title></circle><circle cx="328.73" cy="92.16" r="3.6"><title>case_0018</title></circle><circle cx="188.95" cy="183.65" r="3.6"><title>case_0019</title></circle><circle cx="87.44" cy="250.10" r="3.6"><title>case_0020</title></circle><circle cx="140.88" cy="215.15" r="3.6"><title>case_0021</title></circle><circle cx="424.36" cy="29.57" r="3.6"><title>case_0022</title></circle><circle cx="300.35" cy="110.70" r="3.6"><title>case_0023</title></circle><circle cx="407.53" cy="40.59" r="3.6"><title>case_0025</title></circle><circle cx="313.33" cy="102.20" r="3.6"><title>case_0026</title></circle><circle cx="396.70" cy="47.61" r="3.6"><title>case_0027</title></circle><circle cx="257.25" cy="138.95" r="3.6"><title>case_0028</title></circle><circle cx="120.89" cy="228.23" r="3.6"><title>case_0030</title></circle><circle cx="378.57" cy="59.51" r="3.6"><title>case_0031</title></circle><circle cx="216.99" cy="165.30" r="3.6"><title>case_0032</title></circle><circle cx="103.69" cy="239.49" r="3.6"><title>case_0033</title></circle><circle cx="415.82" cy="35.13" r="3.6"><title>case_0034</title></circle><circle cx="93.91" cy="245.84" r="3.6"><title>case_0035</title></circle><circle cx="200.18" cy="176.31" r="3.6"><title>case_0036</title></circle><circle cx="335.59" cy="87.65" r="3.6"><title>case_0037</title></circle><circle cx="374.76" cy="62.05" r="3.6"><title>case_0038</title></circle><circle cx="276.27" cy="126.49" r="3.6"><title>case_0039</title></circle><circle cx="295.23" cy="114.07" r="3.6"><title>case_0040</title></circle><circle cx="112.34" cy="233.78" r="3.6"><title>case_0042</title></circle><circle cx="286.78" cy="119.63" r="3.6"><title>case_0043</title></circle><circle cx="341.49" cy="83.79" r="3.6"><title>case_0045</title></circle><circle cx="175.41" cy="192.55" r="3.6"><title>case_0047</title></circle><circle cx="358.49" cy="72.64" r="3.6"><title>case_0048</title></circle>
+  </g>
+</svg>
+
+    </figure>
+    <figure>
+      <figcaption>Error by case</figcaption>
+      
+<svg viewBox="0 0 460 220" role="img" aria-label="Error plot for outlet_T_K">
+  <rect x="0" y="0" width="460" height="220" rx="6" fill="#ffffff" />
+  <line x1="54" y1="100.00" x2="442" y2="100.00" class="ideal" />
+  <line x1="54" y1="182" x2="442" y2="182" class="axis" />
+  <line x1="54" y1="182" x2="54" y2="18" class="axis" />
+  <text x="248.0" y="210" text-anchor="middle">Case index</text>
+  <text x="15" y="100.0" transform="rotate(-90 15 100.0)" text-anchor="middle">Prediction error</text>
+  <text x="46" y="22" text-anchor="end">+0.0162</text>
+  <text x="46" y="182" text-anchor="end">-0.0162</text>
+  <g>
+    <rect class="pos" x="55.00" y="55.55" width="8.21" height="44.45"><title>case_0001: 0.00877338</title></rect><rect class="neg" x="65.21" y="100.00" width="8.21" height="26.14"><title>case_0002: -0.00515843</title></rect><rect class="pos" x="75.42" y="90.55" width="8.21" height="9.45"><title>case_0004: 0.00186456</title></rect><rect class="neg" x="85.63" y="100.00" width="8.21" height="82.00"><title>case_0006: -0.0161843</title></rect><rect class="neg" x="95.84" y="100.00" width="8.21" height="16.36"><title>case_0007: -0.00322978</title></rect><rect class="pos" x="106.05" y="57.26" width="8.21" height="42.74"><title>case_0008: 0.00843613</title></rect><rect class="pos" x="116.26" y="92.31" width="8.21" height="7.69"><title>case_0009: 0.00151858</title></rect><rect class="neg" x="126.47" y="100.00" width="8.21" height="57.28"><title>case_0010: -0.0113044</title></rect><rect class="pos" x="136.68" y="54.58" width="8.21" height="45.42"><title>case_0011: 0.00896436</title></rect><rect class="neg" x="146.89" y="100.00" width="8.21" height="34.94"><title>case_0012: -0.00689564</title></rect><rect class="pos" x="157.11" y="74.12" width="8.21" height="25.88"><title>case_0014: 0.00510881</title></rect><rect class="neg" x="167.32" y="100.00" width="8.21" height="33.99"><title>case_0017: -0.00670814</title></rect><rect class="neg" x="177.53" y="100.00" width="8.21" height="18.56"><title>case_0018: -0.00366343</title></rect><rect class="pos" x="187.74" y="83.79" width="8.21" height="16.21"><title>case_0019: 0.00319961</title></rect><rect class="pos" x="197.95" y="84.85" width="8.21" height="15.15"><title>case_0020: 0.00298948</title></rect><rect class="neg" x="208.16" y="100.00" width="8.21" height="45.22"><title>case_0021: -0.0089241</title></rect><rect class="neg" x="218.37" y="100.00" width="8.21" height="32.64"><title>case_0022: -0.0064425</title></rect><rect class="pos" x="228.58" y="42.01" width="8.21" height="57.99"><title>case_0023: 0.0114461</title></rect><rect class="neg" x="238.79" y="100.00" width="8.21" height="39.28"><title>case_0025: -0.00775318</title></rect><rect class="pos" x="249.00" y="57.99" width="8.21" height="42.01"><title>case_0026: 0.00829096</title></rect><rect class="pos" x="259.21" y="18.91" width="8.21" height="81.09"><title>case_0027: 0.0160045</title></rect><rect class="neg" x="269.42" y="100.00" width="8.21" height="14.52"><title>case_0028: -0.00286587</title></rect><rect class="neg" x="279.63" y="100.00" width="8.21" height="32.09"><title>case_0030: -0.00633302</title></rect><rect class="pos" x="289.84" y="84.39" width="8.21" height="15.61"><title>case_0031: 0.00308027</title></rect><rect class="neg" x="300.05" y="100.00" width="8.21" height="0.86"><title>case_0032: -0.000170702</title></rect><rect class="neg" x="310.26" y="100.00" width="8.21" height="22.11"><title>case_0033: -0.00436351</title></rect><rect class="pos" x="320.47" y="93.46" width="8.21" height="6.54"><title>case_0034: 0.00129065</title></rect><rect class="pos" x="330.68" y="46.27" width="8.21" height="53.73"><title>case_0035: 0.0106052</title></rect><rect class="neg" x="340.89" y="100.00" width="8.21" height="16.78"><title>case_0036: -0.00331279</title></rect><rect class="pos" x="351.11" y="79.75" width="8.21" height="20.25"><title>case_0037: 0.00399626</title></rect><rect class="neg" x="361.32" y="100.00" width="8.21" height="48.88"><title>case_0038: -0.00964829</title></rect><rect class="pos" x="371.53" y="90.48" width="8.21" height="9.52"><title>case_0039: 0.00187927</title></rect><rect class="pos" x="381.74" y="86.80" width="8.21" height="13.20"><title>case_0040: 0.00260465</title></rect><rect class="pos" x="391.95" y="56.67" width="8.21" height="43.33"><title>case_0042: 0.00855187</title></rect><rect class="neg" x="402.16" y="100.00" width="8.21" height="22.69"><title>case_0043: -0.00447808</title></rect><rect class="pos" x="412.37" y="99.59" width="8.21" height="0.41"><title>case_0045: 8.10765e-05</title></rect><rect class="neg" x="422.58" y="100.00" width="8.21" height="58.34"><title>case_0047: -0.011514</title></rect><rect class="pos" x="432.79" y="47.99" width="8.21" height="52.01"><title>case_0048: 0.0102645</title></rect>
+  </g>
+</svg>
+
+    </figure>
+  </div>
+</section>
+
+<section>
+  <h2>Outlet pressure</h2>
+  <div class="plots">
+    <figure>
+      <figcaption>Parity</figcaption>
+      
+<svg viewBox="0 0 460 320" role="img" aria-label="Parity plot for outlet_p_Pa">
+  <rect x="0" y="0" width="460" height="320" rx="6" fill="#ffffff" />
+  <line x1="54" y1="272" x2="442" y2="18" class="ideal" />
+  <line x1="54" y1="272" x2="442" y2="272" class="axis" />
+  <line x1="54" y1="272" x2="54" y2="18" class="axis" />
+  <text x="248.0" y="308" text-anchor="middle">CFD actual</text>
+  <text x="15" y="145.0" transform="rotate(-90 15 145.0)" text-anchor="middle">Surrogate predicted</text>
+  <text x="54" y="290" text-anchor="start">8.929e+04</text>
+  <text x="442" y="290" text-anchor="end">1.104e+05</text>
+  <text x="46" y="272" text-anchor="end">8.929e+04</text>
+  <text x="46" y="22" text-anchor="end">1.104e+05</text>
+  <g class="points">
+    <circle cx="214.75" cy="166.78" r="3.6"><title>case_0001</title></circle><circle cx="258.16" cy="138.35" r="3.6"><title>case_0002</title></circle><circle cx="90.62" cy="248.06" r="3.6"><title>case_0004</title></circle><circle cx="262.76" cy="135.32" r="3.6"><title>case_0006</title></circle><circle cx="238.70" cy="151.09" r="3.6"><title>case_0007</title></circle><circle cx="213.97" cy="167.27" r="3.6"><title>case_0008</title></circle><circle cx="179.93" cy="189.58" r="3.6"><title>case_0009</title></circle><circle cx="87.41" cy="250.10" r="3.6"><title>case_0010</title></circle><circle cx="303.26" cy="108.81" r="3.6"><title>case_0011</title></circle><circle cx="279.66" cy="124.25" r="3.6"><title>case_0012</title></circle><circle cx="368.15" cy="66.38" r="3.6"><title>case_0014</title></circle><circle cx="153.80" cy="206.66" r="3.6"><title>case_0017</title></circle><circle cx="412.60" cy="37.25" r="3.6"><title>case_0018</title></circle><circle cx="98.29" cy="242.98" r="3.6"><title>case_0019</title></circle><circle cx="301.16" cy="110.20" r="3.6"><title>case_0020</title></circle><circle cx="197.42" cy="178.11" r="3.6"><title>case_0021</title></circle><circle cx="282.85" cy="122.20" r="3.6"><title>case_0022</title></circle><circle cx="147.92" cy="210.56" r="3.6"><title>case_0023</title></circle><circle cx="247.12" cy="145.58" r="3.6"><title>case_0025</title></circle><circle cx="120.06" cy="228.78" r="3.6"><title>case_0026</title></circle><circle cx="190.70" cy="182.53" r="3.6"><title>case_0027</title></circle><circle cx="391.22" cy="51.26" r="3.6"><title>case_0028</title></circle><circle cx="322.31" cy="96.33" r="3.6"><title>case_0030</title></circle><circle cx="342.33" cy="83.25" r="3.6"><title>case_0031</title></circle><circle cx="164.12" cy="199.93" r="3.6"><title>case_0032</title></circle><circle cx="158.82" cy="203.38" r="3.6"><title>case_0033</title></circle><circle cx="265.64" cy="133.46" r="3.6"><title>case_0034</title></circle><circle cx="412.86" cy="37.12" r="3.6"><title>case_0035</title></circle><circle cx="312.59" cy="102.69" r="3.6"><title>case_0036</title></circle><circle cx="117.14" cy="230.68" r="3.6"><title>case_0037</title></circle><circle cx="71.64" cy="260.41" r="3.6"><title>case_0038</title></circle><circle cx="80.28" cy="254.81" r="3.6"><title>case_0039</title></circle><circle cx="129.56" cy="222.50" r="3.6"><title>case_0040</title></circle><circle cx="325.90" cy="94.01" r="3.6"><title>case_0042</title></circle><circle cx="424.35" cy="29.55" r="3.6"><title>case_0043</title></circle><circle cx="379.30" cy="59.05" r="3.6"><title>case_0045</title></circle><circle cx="351.16" cy="77.41" r="3.6"><title>case_0047</title></circle><circle cx="354.48" cy="75.27" r="3.6"><title>case_0048</title></circle>
+  </g>
+</svg>
+
+    </figure>
+    <figure>
+      <figcaption>Error by case</figcaption>
+      
+<svg viewBox="0 0 460 220" role="img" aria-label="Error plot for outlet_p_Pa">
+  <rect x="0" y="0" width="460" height="220" rx="6" fill="#ffffff" />
+  <line x1="54" y1="100.00" x2="442" y2="100.00" class="ideal" />
+  <line x1="54" y1="182" x2="442" y2="182" class="axis" />
+  <line x1="54" y1="182" x2="54" y2="18" class="axis" />
+  <text x="248.0" y="210" text-anchor="middle">Case index</text>
+  <text x="15" y="100.0" transform="rotate(-90 15 100.0)" text-anchor="middle">Prediction error</text>
+  <text x="46" y="22" text-anchor="end">+4.38</text>
+  <text x="46" y="182" text-anchor="end">-4.38</text>
+  <g>
+    <rect class="neg" x="55.00" y="100.00" width="8.21" height="29.35"><title>case_0001: -1.56593</title></rect><rect class="pos" x="65.21" y="98.91" width="8.21" height="1.09"><title>case_0002: 0.0580224</title></rect><rect class="neg" x="75.42" y="100.00" width="8.21" height="41.73"><title>case_0004: -2.22638</title></rect><rect class="pos" x="85.63" y="72.15" width="8.21" height="27.85"><title>case_0006: 1.48624</title></rect><rect class="neg" x="95.84" y="100.00" width="8.21" height="2.22"><title>case_0007: -0.118664</title></rect><rect class="pos" x="106.05" y="97.46" width="8.21" height="2.54"><title>case_0008: 0.135319</title></rect><rect class="neg" x="116.26" y="100.00" width="8.21" height="37.05"><title>case_0009: -1.97712</title></rect><rect class="pos" x="126.47" y="53.78" width="8.21" height="46.22"><title>case_0010: 2.46628</title></rect><rect class="pos" x="136.68" y="81.78" width="8.21" height="18.22"><title>case_0011: 0.972167</title></rect><rect class="pos" x="146.89" y="59.46" width="8.21" height="40.54"><title>case_0012: 2.16329</title></rect><rect class="neg" x="157.11" y="100.00" width="8.21" height="54.17"><title>case_0014: -2.89027</title></rect><rect class="pos" x="167.32" y="95.96" width="8.21" height="4.04"><title>case_0017: 0.215516</title></rect><rect class="neg" x="177.53" y="100.00" width="8.21" height="11.26"><title>case_0018: -0.600597</title></rect><rect class="pos" x="187.74" y="59.90" width="8.21" height="40.10"><title>case_0019: 2.13946</title></rect><rect class="pos" x="197.95" y="97.78" width="8.21" height="2.22"><title>case_0020: 0.118406</title></rect><rect class="neg" x="208.16" y="100.00" width="8.21" height="3.29"><title>case_0021: -0.175572</title></rect><rect class="neg" x="218.37" y="100.00" width="8.21" height="19.55"><title>case_0022: -1.04325</title></rect><rect class="neg" x="228.58" y="100.00" width="8.21" height="71.70"><title>case_0023: -3.82558</title></rect><rect class="neg" x="238.79" y="100.00" width="8.21" height="6.59"><title>case_0025: -0.351419</title></rect><rect class="neg" x="249.00" y="100.00" width="8.21" height="34.29"><title>case_0026: -1.82943</title></rect><rect class="neg" x="259.21" y="100.00" width="8.21" height="21.68"><title>case_0027: -1.15699</title></rect><rect class="neg" x="269.42" y="100.00" width="8.21" height="24.35"><title>case_0028: -1.29948</title></rect><rect class="pos" x="279.63" y="59.85" width="8.21" height="40.15"><title>case_0030: 2.14259</title></rect><rect class="neg" x="289.84" y="100.00" width="8.21" height="6.34"><title>case_0031: -0.338426</title></rect><rect class="neg" x="300.05" y="100.00" width="8.21" height="34.08"><title>case_0032: -1.81835</title></rect><rect class="neg" x="310.26" y="100.00" width="8.21" height="4.52"><title>case_0033: -0.241057</title></rect><rect class="neg" x="320.47" y="100.00" width="8.21" height="7.12"><title>case_0034: -0.380033</title></rect><rect class="neg" x="330.68" y="100.00" width="8.21" height="67.17"><title>case_0035: -3.58408</title></rect><rect class="pos" x="340.89" y="56.51" width="8.21" height="43.49"><title>case_0036: 2.32062</title></rect><rect class="neg" x="351.11" y="100.00" width="8.21" height="32.31"><title>case_0037: -1.724</title></rect><rect class="pos" x="361.32" y="29.56" width="8.21" height="70.44"><title>case_0038: 3.75857</title></rect><rect class="neg" x="371.53" y="100.00" width="8.21" height="15.82"><title>case_0039: -0.844325</title></rect><rect class="pos" x="381.74" y="44.73" width="8.21" height="55.27"><title>case_0040: 2.94883</title></rect><rect class="neg" x="391.95" y="100.00" width="8.21" height="3.67"><title>case_0042: -0.195844</title></rect><rect class="pos" x="402.16" y="84.88" width="8.21" height="15.12"><title>case_0043: 0.806859</title></rect><rect class="neg" x="412.37" y="100.00" width="8.21" height="0.62"><title>case_0045: -0.033163</title></rect><rect class="pos" x="422.58" y="18.00" width="8.21" height="82.00"><title>case_0047: 4.37535</title></rect><rect class="pos" x="432.79" y="60.41" width="8.21" height="39.59"><title>case_0048: 2.11242</title></rect>
+  </g>
+</svg>
+
+    </figure>
+  </div>
+</section>
+
+<section>
+  <h2>Outlet density</h2>
+  <div class="plots">
+    <figure>
+      <figcaption>Parity</figcaption>
+      
+<svg viewBox="0 0 460 320" role="img" aria-label="Parity plot for outlet_rho_kg_m3">
+  <rect x="0" y="0" width="460" height="320" rx="6" fill="#ffffff" />
+  <line x1="54" y1="272" x2="442" y2="18" class="ideal" />
+  <line x1="54" y1="272" x2="442" y2="272" class="axis" />
+  <line x1="54" y1="272" x2="54" y2="18" class="axis" />
+  <text x="248.0" y="308" text-anchor="middle">CFD actual</text>
+  <text x="15" y="145.0" transform="rotate(-90 15 145.0)" text-anchor="middle">Surrogate predicted</text>
+  <text x="54" y="290" text-anchor="start">1.1</text>
+  <text x="442" y="290" text-anchor="end">1.217</text>
+  <text x="46" y="272" text-anchor="end">1.1</text>
+  <text x="46" y="22" text-anchor="end">1.217</text>
+  <g class="points">
+    <circle cx="195.44" cy="179.59" r="3.6"><title>case_0001</title></circle><circle cx="267.26" cy="132.19" r="3.6"><title>case_0002</title></circle><circle cx="138.12" cy="217.06" r="3.6"><title>case_0004</title></circle><circle cx="300.44" cy="110.47" r="3.6"><title>case_0006</title></circle><circle cx="130.23" cy="222.01" r="3.6"><title>case_0007</title></circle><circle cx="329.47" cy="91.86" r="3.6"><title>case_0008</title></circle><circle cx="190.79" cy="182.55" r="3.6"><title>case_0009</title></circle><circle cx="72.08" cy="259.87" r="3.6"><title>case_0010</title></circle><circle cx="209.78" cy="170.16" r="3.6"><title>case_0011</title></circle><circle cx="268.64" cy="131.32" r="3.6"><title>case_0012</title></circle><circle cx="352.47" cy="76.54" r="3.6"><title>case_0014</title></circle><circle cx="119.90" cy="228.94" r="3.6"><title>case_0017</title></circle><circle cx="257.47" cy="138.82" r="3.6"><title>case_0018</title></circle><circle cx="185.00" cy="186.10" r="3.6"><title>case_0019</title></circle><circle cx="366.64" cy="67.53" r="3.6"><title>case_0020</title></circle><circle cx="269.40" cy="130.79" r="3.6"><title>case_0021</title></circle><circle cx="144.29" cy="212.79" r="3.6"><title>case_0022</title></circle><circle cx="145.80" cy="212.17" r="3.6"><title>case_0023</title></circle><circle cx="136.54" cy="217.94" r="3.6"><title>case_0025</title></circle><circle cx="125.31" cy="225.51" r="3.6"><title>case_0026</title></circle><circle cx="116.09" cy="231.29" r="3.6"><title>case_0027</title></circle><circle cx="292.01" cy="115.92" r="3.6"><title>case_0028</title></circle><circle cx="352.38" cy="76.70" r="3.6"><title>case_0030</title></circle><circle cx="195.60" cy="179.54" r="3.6"><title>case_0031</title></circle><circle cx="202.09" cy="175.02" r="3.6"><title>case_0032</title></circle><circle cx="274.38" cy="127.54" r="3.6"><title>case_0033</title></circle><circle cx="140.79" cy="215.12" r="3.6"><title>case_0034</title></circle><circle cx="424.36" cy="29.83" r="3.6"><title>case_0035</title></circle><circle cx="289.95" cy="117.41" r="3.6"><title>case_0036</title></circle><circle cx="112.36" cy="233.99" r="3.6"><title>case_0037</title></circle><circle cx="71.64" cy="260.23" r="3.6"><title>case_0038</title></circle><circle cx="125.58" cy="225.27" r="3.6"><title>case_0039</title></circle><circle cx="139.63" cy="216.03" r="3.6"><title>case_0040</title></circle><circle cx="360.97" cy="71.23" r="3.6"><title>case_0042</title></circle><circle cx="289.32" cy="117.82" r="3.6"><title>case_0043</title></circle><circle cx="233.98" cy="154.26" r="3.6"><title>case_0045</title></circle><circle cx="327.55" cy="92.61" r="3.6"><title>case_0047</title></circle><circle cx="212.46" cy="168.46" r="3.6"><title>case_0048</title></circle>
+  </g>
+</svg>
+
+    </figure>
+    <figure>
+      <figcaption>Error by case</figcaption>
+      
+<svg viewBox="0 0 460 220" role="img" aria-label="Error plot for outlet_rho_kg_m3">
+  <rect x="0" y="0" width="460" height="220" rx="6" fill="#ffffff" />
+  <line x1="54" y1="100.00" x2="442" y2="100.00" class="ideal" />
+  <line x1="54" y1="182" x2="442" y2="182" class="axis" />
+  <line x1="54" y1="182" x2="54" y2="18" class="axis" />
+  <text x="248.0" y="210" text-anchor="middle">Case index</text>
+  <text x="15" y="100.0" transform="rotate(-90 15 100.0)" text-anchor="middle">Prediction error</text>
+  <text x="46" y="22" text-anchor="end">+0.000148</text>
+  <text x="46" y="182" text-anchor="end">-0.000148</text>
+  <g>
+    <rect class="neg" x="55.00" y="100.00" width="8.21" height="47.03"><title>case_0001: -8.47745e-05</title></rect><rect class="pos" x="65.21" y="46.90" width="8.21" height="53.10"><title>case_0002: 9.57069e-05</title></rect><rect class="neg" x="75.42" y="100.00" width="8.21" height="32.82"><title>case_0004: -5.91522e-05</title></rect><rect class="pos" x="85.63" y="49.19" width="8.21" height="50.81"><title>case_0006: 9.15738e-05</title></rect><rect class="pos" x="95.84" y="76.24" width="8.21" height="23.76"><title>case_0007: 4.28334e-05</title></rect><rect class="neg" x="106.05" y="100.00" width="8.21" height="50.17"><title>case_0008: -9.04242e-05</title></rect><rect class="neg" x="116.26" y="100.00" width="8.21" height="24.28"><title>case_0009: -4.37685e-05</title></rect><rect class="pos" x="126.47" y="24.99" width="8.21" height="75.01"><title>case_0010: 0.00013521</title></rect><rect class="neg" x="136.68" y="100.00" width="8.21" height="35.76"><title>case_0011: -6.44519e-05</title></rect><rect class="pos" x="146.89" y="57.33" width="8.21" height="42.67"><title>case_0012: 7.69155e-05</title></rect><rect class="pos" x="157.11" y="83.42" width="8.21" height="16.58"><title>case_0014: 2.98784e-05</title></rect><rect class="neg" x="167.32" y="100.00" width="8.21" height="20.99"><title>case_0017: -3.78385e-05</title></rect><rect class="neg" x="177.53" y="100.00" width="8.21" height="5.15"><title>case_0018: -9.28358e-06</title></rect><rect class="pos" x="187.74" y="63.73" width="8.21" height="36.27"><title>case_0019: 6.53818e-05</title></rect><rect class="neg" x="197.95" y="100.00" width="8.21" height="49.62"><title>case_0020: -8.94363e-05</title></rect><rect class="pos" x="208.16" y="47.98" width="8.21" height="52.02"><title>case_0021: 9.37705e-05</title></rect><rect class="pos" x="218.37" y="73.71" width="8.21" height="26.29"><title>case_0022: 4.73813e-05</title></rect><rect class="neg" x="228.58" y="100.00" width="8.21" height="68.44"><title>case_0023: -0.000123351</title></rect><rect class="pos" x="238.79" y="93.58" width="8.21" height="6.42"><title>case_0025: 1.15763e-05</title></rect><rect class="neg" x="249.00" y="100.00" width="8.21" height="51.17"><title>case_0026: -9.22287e-05</title></rect><rect class="pos" x="259.21" y="84.06" width="8.21" height="15.94"><title>case_0027: 2.87306e-05</title></rect><rect class="pos" x="269.42" y="30.48" width="8.21" height="69.52"><title>case_0028: 0.0001253</title></rect><rect class="neg" x="279.63" y="100.00" width="8.21" height="8.16"><title>case_0030: -1.47073e-05</title></rect><rect class="neg" x="289.84" y="100.00" width="8.21" height="60.71"><title>case_0031: -0.000109428</title></rect><rect class="pos" x="300.05" y="90.17" width="8.21" height="9.83"><title>case_0032: 1.77235e-05</title></rect><rect class="pos" x="310.26" y="49.94" width="8.21" height="50.06"><title>case_0033: 9.02329e-05</title></rect><rect class="pos" x="320.47" y="84.34" width="8.21" height="15.66"><title>case_0034: 2.82244e-05</title></rect><rect class="neg" x="330.68" y="100.00" width="8.21" height="73.17"><title>case_0035: -0.000131879</title></rect><rect class="pos" x="340.89" y="66.29" width="8.21" height="33.71"><title>case_0036: 6.07513e-05</title></rect><rect class="neg" x="351.11" y="100.00" width="8.21" height="48.86"><title>case_0037: -8.807e-05</title></rect><rect class="pos" x="361.32" y="42.58" width="8.21" height="57.42"><title>case_0038: 0.000103494</title></rect><rect class="neg" x="371.53" y="100.00" width="8.21" height="32.73"><title>case_0039: -5.90011e-05</title></rect><rect class="neg" x="381.74" y="100.00" width="8.21" height="22.56"><title>case_0040: -4.06563e-05</title></rect><rect class="neg" x="391.95" y="100.00" width="8.21" height="46.90"><title>case_0042: -8.45344e-05</title></rect><rect class="pos" x="402.16" y="67.33" width="8.21" height="32.67"><title>case_0043: 5.88912e-05</title></rect><rect class="neg" x="412.37" y="100.00" width="8.21" height="19.94"><title>case_0045: -3.59419e-05</title></rect><rect class="pos" x="422.58" y="18.00" width="8.21" height="82.00"><title>case_0047: 0.0001478</title></rect><rect class="neg" x="432.79" y="100.00" width="8.21" height="51.31"><title>case_0048: -9.24911e-05</title></rect>
+  </g>
+</svg>
+
+    </figure>
+  </div>
+</section>
+
+</main>
+</body>
+</html>

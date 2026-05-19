@@ -1,0 +1,68 @@
+{
+  "rows": 4598,
+  "cases": 38,
+  "cv_splits": 5,
+  "validation": "GroupKFold by case_id",
+  "selected_model": "mlp",
+  "inputs": [
+    "mass_flow_kg_s",
+    "inlet_temperature_K",
+    "outlet_pressure_Pa",
+    "x_m"
+  ],
+  "outputs": [
+    "p_Pa",
+    "T_K"
+  ],
+  "model_comparison": [
+    {
+      "name": "mlp",
+      "selection_score_normalized_mae": 0.013395722971666652,
+      "mae": {
+        "p_Pa": 256.9923880845105,
+        "T_K": 1.0318361095782862
+      },
+      "normalized_mae": {
+        "p_Pa": 0.01318538050387348,
+        "T_K": 0.013606065439459825
+      },
+      "r2": {
+        "p_Pa": 0.9963530917277723,
+        "T_K": 0.995826209395601
+      }
+    },
+    {
+      "name": "extra_trees",
+      "selection_score_normalized_mae": 0.12736748171918685,
+      "mae": {
+        "p_Pa": 143.22257605893515,
+        "T_K": 18.76093759127884
+      },
+      "normalized_mae": {
+        "p_Pa": 0.00734824940208352,
+        "T_K": 0.2473867140362902
+      },
+      "r2": {
+        "p_Pa": 0.998555988488161,
+        "T_K": -0.0006583947502711851
+      }
+    },
+    {
+      "name": "random_forest",
+      "selection_score_normalized_mae": 0.13265590103651,
+      "mae": {
+        "p_Pa": 677.8439424164482,
+        "T_K": 17.482887111030042
+      },
+      "normalized_mae": {
+        "p_Pa": 0.03477780166806919,
+        "T_K": 0.2305340004049508
+      },
+      "r2": {
+        "p_Pa": 0.979346636059308,
+        "T_K": 0.0483990409796764
+      }
+    }
+  ],
+  "note": "Centerline-only p/T distribution surrogate at final CFD frame. Not a full 2D/3D field model."
+}

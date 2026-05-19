@@ -1,0 +1,19 @@
+{
+  "data": "/home/smallya1970/Nozzle_CFD/Results/surrogate_dataset_50_filtered.csv",
+  "quality_filter": "good",
+  "rows": 38,
+  "bounds": {
+    "mass_flow_kg_s": {
+      "min": 0.0044849038378285,
+      "max": 0.011857587552978
+    },
+    "inlet_temperature_K": {
+      "min": 283.46618605195505,
+      "max": 358.732724292446
+    },
+    "outlet_pressure_Pa": {
+      "min": 90245.29128912542,
+      "max": 109436.32492096678
+    }
+  }
+}

@@ -1,0 +1,2 @@
+case_id,mass_flow_kg_s,inlet_temperature_K,outlet_pressure_Pa,result_time,outlet_U_mag_m_s,outlet_T_K,outlet_p_Pa,outlet_rho_kg_m3,quality,quality_reason
+case_unseen_001,0.0072,330,101000,300,6.539437489860732,330.04078,101000.0,1.1476306,good,residuals and continuity are within first-pass limits

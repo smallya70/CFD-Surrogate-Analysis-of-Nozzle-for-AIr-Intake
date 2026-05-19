@@ -1,0 +1,46 @@
+{
+  "model": "/home/smallya1970/Nozzle_CFD/AI_Model/nozzle_surrogate_38_good.joblib",
+  "data": "/home/smallya1970/Nozzle_CFD/Results/surrogate_dataset_50_filtered.csv",
+  "source_rows": 39,
+  "verified_rows": 38,
+  "quality_filter": "good",
+  "outputs": {
+    "outlet_U_mag_m_s": {
+      "mae": 0.0008444742500627848,
+      "max_abs_error": 0.002554412464791156,
+      "mean_pct_error": 0.012425612933021234,
+      "max_pct_error": 0.023264588088226925,
+      "worst_case_id": "case_0040",
+      "worst_actual": 10.97983104237216,
+      "worst_predicted": 10.977276629907369
+    },
+    "outlet_T_K": {
+      "mae": 0.006260536905786371,
+      "max_abs_error": 0.016184271088661717,
+      "mean_pct_error": 0.0019462861133388298,
+      "max_pct_error": 0.005401740219251347,
+      "worst_case_id": "case_0006",
+      "worst_actual": 299.61217,
+      "worst_predicted": 299.59598572891133
+    },
+    "outlet_p_Pa": {
+      "mae": 1.485259902614512,
+      "max_abs_error": 4.37535448858398,
+      "mean_pct_error": 0.0015073015616929438,
+      "max_pct_error": 0.004149051133015465,
+      "worst_case_id": "case_0047",
+      "worst_actual": 105454.34,
+      "worst_predicted": 105458.71535448858
+    },
+    "outlet_rho_kg_m3": {
+      "mae": 7.112613762383369e-05,
+      "max_abs_error": 0.0001477998159018501,
+      "mean_pct_error": 0.006173670529418166,
+      "max_pct_error": 0.012496102648581009,
+      "worst_case_id": "case_0047",
+      "worst_actual": 1.1827673,
+      "worst_predicted": 1.182915099815902
+    }
+  },
+  "note": "This verifies the saved model against selected CFD rows. For generalization, use the cross-validation metrics file."
+}

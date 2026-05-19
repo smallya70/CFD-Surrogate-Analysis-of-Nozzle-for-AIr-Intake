@@ -1,0 +1,2 @@
+case_id,mass_flow_kg_s,inlet_temperature_K,outlet_pressure_Pa,status,seconds,message
+case_unseen_001,0.0072,330,101000,completed,846.96,

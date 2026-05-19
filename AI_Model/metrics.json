@@ -1,0 +1,27 @@
+{
+  "rows": 10,
+  "inputs": [
+    "mass_flow_kg_s",
+    "inlet_temperature_K",
+    "outlet_pressure_Pa"
+  ],
+  "outputs": [
+    "outlet_U_mag_m_s",
+    "outlet_T_K",
+    "outlet_p_Pa",
+    "outlet_rho_kg_m3"
+  ],
+  "mae": {
+    "outlet_U_mag_m_s": 3.4709312311255,
+    "outlet_T_K": 77.9659099213438,
+    "outlet_p_Pa": 22679.686724231186,
+    "outlet_rho_kg_m3": 1.6309526801659475
+  },
+  "r2": {
+    "outlet_U_mag_m_s": -1.1637311099585803,
+    "outlet_T_K": -15.304927626684378,
+    "outlet_p_Pa": -61.46290136532887,
+    "outlet_rho_kg_m3": -11070.980731954902
+  },
+  "note": "First proof-of-concept model. Add more CFD cases before trusting interpolation accuracy."
+}

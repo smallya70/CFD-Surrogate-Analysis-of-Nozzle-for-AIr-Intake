@@ -1,0 +1,26 @@
+{
+  "description": "Initial design space for nozzle surrogate data generation.",
+  "inputs": {
+    "mass_flow_kg_s": {
+      "min": 0.002,
+      "max": 0.012,
+      "note": "Gentle range for current compressible setup. Increase after stability checks."
+    },
+    "inlet_temperature_K": {
+      "min": 280.0,
+      "max": 360.0,
+      "note": "Static inlet temperature boundary value."
+    },
+    "outlet_pressure_Pa": {
+      "min": 90000.0,
+      "max": 110000.0,
+      "note": "Static outlet pressure."
+    }
+  },
+  "outputs": [
+    "outlet_U_mag_m_s",
+    "outlet_T_K",
+    "outlet_p_Pa",
+    "outlet_rho_kg_m3"
+  ]
+}

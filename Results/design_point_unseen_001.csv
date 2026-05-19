@@ -1,0 +1,2 @@
+case_id,mass_flow_kg_s,inlet_temperature_K,outlet_pressure_Pa
+case_unseen_001,0.0072,330,101000

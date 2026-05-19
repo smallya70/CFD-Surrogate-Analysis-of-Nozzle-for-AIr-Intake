@@ -1,0 +1,109 @@
+{
+  "source_rows": 39,
+  "rows": 38,
+  "quality_filter": "good",
+  "cv_splits": 5,
+  "selected_model": "gaussian_process",
+  "inputs": [
+    "mass_flow_kg_s",
+    "inlet_temperature_K",
+    "outlet_pressure_Pa"
+  ],
+  "outputs": [
+    "outlet_U_mag_m_s",
+    "outlet_T_K",
+    "outlet_p_Pa",
+    "outlet_rho_kg_m3"
+  ],
+  "model_comparison": [
+    {
+      "name": "gaussian_process",
+      "selection_score_normalized_mae": 0.0003818337806990823,
+      "mae": {
+        "outlet_U_mag_m_s": 0.0013973691562697039,
+        "outlet_T_K": 0.009518936882522823,
+        "outlet_p_Pa": 2.795045672956085,
+        "outlet_rho_kg_m3": 0.00011200363668764208
+      },
+      "normalized_mae": {
+        "outlet_U_mag_m_s": 0.00020523737799169221,
+        "outlet_T_K": 0.00012633793654529647,
+        "outlet_p_Pa": 0.0001456433458026708,
+        "outlet_rho_kg_m3": 0.0010501164624566698
+      },
+      "r2": {
+        "outlet_U_mag_m_s": 0.999998895095446,
+        "outlet_T_K": 0.9999997372064838,
+        "outlet_p_Pa": 0.9999995026317813,
+        "outlet_rho_kg_m3": 0.9999748663719009
+      }
+    },
+    {
+      "name": "mlp",
+      "selection_score_normalized_mae": 0.03304944835551992,
+      "mae": {
+        "outlet_U_mag_m_s": 0.21939758760332884,
+        "outlet_T_K": 2.320712711903161,
+        "outlet_p_Pa": 749.716484590244,
+        "outlet_rho_kg_m3": 0.0032111446431295253
+      },
+      "normalized_mae": {
+        "outlet_U_mag_m_s": 0.03222382962682119,
+        "outlet_T_K": 0.03080113451267876,
+        "outlet_p_Pa": 0.03906598674777906,
+        "outlet_rho_kg_m3": 0.03010684253480066
+      },
+      "r2": {
+        "outlet_U_mag_m_s": 0.9815504604298032,
+        "outlet_T_K": 0.9836457254914842,
+        "outlet_p_Pa": 0.9713927197944866,
+        "outlet_rho_kg_m3": 0.970091830198108
+      }
+    },
+    {
+      "name": "random_forest",
+      "selection_score_normalized_mae": 0.18343252180883202,
+      "mae": {
+        "outlet_U_mag_m_s": 1.9397328535979514,
+        "outlet_T_K": 19.616625149234256,
+        "outlet_p_Pa": 533.191616982078,
+        "outlet_rho_kg_m3": 0.01713923317417933
+      },
+      "normalized_mae": {
+        "outlet_U_mag_m_s": 0.28489657374400273,
+        "outlet_T_K": 0.2603572199209697,
+        "outlet_p_Pa": 0.027783378211875858,
+        "outlet_rho_kg_m3": 0.16069291535847985
+      },
+      "r2": {
+        "outlet_U_mag_m_s": -0.24557888613066403,
+        "outlet_T_K": 0.0026465697357145324,
+        "outlet_p_Pa": 0.9833810105932125,
+        "outlet_rho_kg_m3": 0.4600663587170093
+      }
+    },
+    {
+      "name": "hist_gradient_boosting",
+      "selection_score_normalized_mae": 0.2578277751488763,
+      "mae": {
+        "outlet_U_mag_m_s": 1.86633064911646,
+        "outlet_T_K": 19.700813388228635,
+        "outlet_p_Pa": 5108.2523713073,
+        "outlet_rho_kg_m3": 0.024482521312959863
+      },
+      "normalized_mae": {
+        "outlet_U_mag_m_s": 0.27411568887975735,
+        "outlet_T_K": 0.2614745892792497,
+        "outlet_p_Pa": 0.2661791804549562,
+        "outlet_rho_kg_m3": 0.22954164198154192
+      },
+      "r2": {
+        "outlet_U_mag_m_s": -0.12296129070787254,
+        "outlet_T_K": -0.014873159040515782,
+        "outlet_p_Pa": -0.06268971474916207,
+        "outlet_rho_kg_m3": -0.027199511651335273
+      }
+    }
+  ],
+  "note": "Small-data surrogate selected by lowest mean normalized MAE across outputs. Use as an interpolation aid only until more CFD cases are available."
+}
