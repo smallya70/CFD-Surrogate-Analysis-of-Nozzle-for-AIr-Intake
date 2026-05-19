@@ -1,6 +1,45 @@
-# Nozzle CFD Digital Twin
+# CFD Surrogate Analysis of Nozzle for Air Intake
 
-This project is being structured as a nozzle digital-twin workflow:
+A full digital-twin workflow for a converging–diverging nozzle: OpenFOAM CFD
+simulations → scikit-learn surrogate models → interactive Streamlit UI.
+
+## Results at a Glance
+
+| | Outlet scalar surrogate (GP) | Centerline UPT surrogate (MLP, time-dep.) |
+|---|---|---|
+| **Velocity U** | R² = 0.999999 | R² = 0.9944 |
+| **Temperature T** | R² = 1.000000 | R² = 0.9982 |
+| **Pressure p** | R² = 1.000000 | R² = 0.9984 |
+
+### Surrogate accuracy
+
+![R² comparison](Results/figures/01_r2_comparison.png)
+
+### Outlet surrogate – CFD vs predicted
+
+![Outlet scatter](Results/figures/02_outlet_scatter.png)
+
+### Design space – 50 sampled cases
+
+![Design space](Results/figures/04_design_space.png)
+
+### Sample centerline profiles along nozzle axis
+
+![Centerline profiles](Results/figures/05_centerline_profiles.png)
+
+### Centerline surrogate – CFD vs predicted
+
+![Centerline scatter](Results/figures/06_centerline_scatter.png)
+
+### Unseen-case validation
+
+![Unseen case comparison](Results/figures/08_unseen_comparison.png)
+
+---
+
+## Workflow
+
+This project is structured as a nozzle digital-twin workflow:
 
 1. Run OpenFOAM for selected operating conditions.
 2. Extract scalar engineering outputs from each CFD case.
